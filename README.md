@@ -2,6 +2,15 @@
 
 **Tagline:** *Find the Right Location. Build the Next Successful Store.*
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-sitesphere--bengaluru.vercel.app-3267DB?style=for-the-badge)](https://sitesphere-bengaluru.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-SiteSphere-17243A?style=for-the-badge&logo=github)](https://github.com/Rashmigowda1206/SiteSphere-Bengaluru-Location-Intelligence-Platform)
+
+## Live Deployment
+- **Production App:** [https://sitesphere-bengaluru.vercel.app](https://sitesphere-bengaluru.vercel.app)
+- **Interactive Bengaluru GIS Map:** [https://sitesphere-bengaluru.vercel.app/map](https://sitesphere-bengaluru.vercel.app/map)
+- **API Health Check:** [https://sitesphere-bengaluru.vercel.app/api/health](https://sitesphere-bengaluru.vercel.app/api/health)
+- **Hosting:** Deployed via **Vercel Services** (Vite React SPA + FastAPI Python Serverless Function with pre-seeded Bengaluru SQLite database copied to writable `/tmp` on cold start).
+
 SiteSphere is a full-stack geospatial business intelligence platform built exclusively for **BENGALURU | KARNATAKA | INDIA** (default centre `12.9716°N, 77.5946°E`, zoom `11`).
 
 ## Key Features
