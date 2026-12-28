@@ -1,14 +1,21 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "frontend": {
-      "root": "frontend",
+      "root": "frontend/",
       "rewrites": [
         { "source": "/(.*)", "destination": "/index.html" }
       ]
     },
     "backend": {
-      "root": "backend",
-      "entrypoint": "app/main:app"
+      "root": "backend/",
+      "entrypoint": "app.main:app",
+      "functions": {
+        "app/main.py": {
+          "maxDuration": 60,
+          "excludeFiles": "{app/tests/**,Dockerfile,requirements-full.txt,alembic.ini}"
+        }
+      }
     }
   },
   "rewrites": [
