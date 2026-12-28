@@ -1,0 +1,199 @@
+ward_no,ward_name,taluk,hobli,assembly_constituency,lok_sabha_constituency,reported_area_sq_km,households_2011,population_2001,population_2011,pop_density_2001,pop_density_2011,pop_growth_rate_2001_2011_pct,hh_growth_rate_2001_2011_pct,bbmp_zone,bbmp_division
+1,Kempegowda Ward,Bangalore North (Additional),Yelahanka-1,Yelahanka,Chikballapur,10.9,8647,21866,34783,2006.0,3182.0,59.1,72.6,Yelahanka,Yelahanka
+2,Chowdeshwari Ward,Bangalore North (Additional),Yelahanka-1,Yelahanka,Chikballapur,6.5,9506,19626,36602,3019.0,5635.0,86.5,111.0,Yelahanka,Yelahanka
+3,Attur,Bangalore North (Additional),Yelahanka-3,Yelahanka,Chikballapur,8.8,14605,24020,58129,2729.0,6606.0,142.0,171.3,Yelahanka,Yelahanka
+4,Yelahanka Satellite Town,Bangalore North (Additional),Yelahanka-1,Yelahanka,Chikballapur,4.6,10583,25782,41986,5604.0,9224.0,62.9,70.3,Yelahanka,Yelahanka
+5,Jakkur,Bangalore North (Additional),Yelahanka-2,Byatarayanapura,Bangalore North,23.5,12387,20964,52025,892.0,2215.0,148.2,168.8,Yelahanka,Byatarayanapura
+6,Thanisandra,Bangalore East,Krishnarajapuram,Byatarayanapura,Bangalore North,10.0,16470,20402,71855,2040.0,7161.0,252.2,301.9,Yelahanka,Byatarayanapura
+7,Byatarayanapura,Bangalore North (Additional),Yelahanka-2,Byatarayanapura,Bangalore North,10.0,18691,31400,72154,3140.0,7198.0,129.8,151.3,Yelahanka,Byatarayanapura
+8,Kodigehalli,Bangalore North (Additional),Yelahanka-3,Byatarayanapura,Bangalore North,3.8,12036,21635,47546,5693.0,12369.0,119.8,134.5,Yelahanka,Byatarayanapura
+9,Vidyaranyapura,Bangalore North (Additional),Yelahanka-3,Byatarayanapura,Bangalore North,9.9,14448,23136,57195,2337.0,5753.0,147.2,165.5,Yelahanka,Byatarayanapura
+10,Doddabommasandra,Bangalore North (Additional),Yelahanka-3,Byatarayanapura,Bangalore North,4.2,8379,21640,36396,5152.0,8673.0,68.2,66.6,Yelahanka,Byatarayanapura
+11,Kuvempunagar,Bangalore North (Additional),Yelahanka-2,Byatarayanapura,Bangalore North,7.1,8519,25295,37128,3563.0,5207.0,46.8,53.2,Yelahanka,Byatarayanapura
+12,Shettyhalli,Bangalore North,Yeshwanthpura-1,Dasarahalli,Bangalore North,8.1,15530,28309,61071,3495.0,7521.0,115.7,131.1,Dasarahalli,Dasarahalli
+13,Mallasandra,Bangalore North,Yeshwanthpura-1,Dasarahalli,Bangalore North,1.3,11221,26253,41482,20195.0,31753.0,58.0,93.2,Dasarahalli,Dasarahalli
+14,Bagalagunte,Bangalore North,Yeshwanthpura-1,Dasarahalli,Bangalore North,4.3,17117,28306,65113,6583.0,15203.0,130.0,137.0,Dasarahalli,Dasarahalli
+15,T. Dasarahalli,Bangalore North,Yeshwanthpura-2,Dasarahalli,Bangalore North,0.9,8849,26050,33042,28944.0,37474.0,26.8,32.1,Dasarahalli,Dasarahalli
+16,Jalahalli,Bangalore North,Yeshwanthpura-1,Rajarajeshwarinagar,Bangalore Rural,5.2,9191,29037,37959,5584.0,7354.0,90.7,37.3,Rajarajeshwarinagar,Yeshwanthpura
+17,J. P. Park,Bangalore North,City Circle,Rajarajeshwarinagar,Bangalore Rural,2.0,12553,35174,49610,17587.0,24203.0,41.0,54.1,Rajarajeshwarinagar,Yeshwanthpura
+18,Radhakrishna Temple,Bangalore North,Yeshwanthpura-1,Hebbal,Bangalore North,1.9,9058,26211,35122,13795.0,18014.0,36.3,48.2,East,Hebbal
+19,Sanjaynagar,Bangalore North,Kasaba-2,Hebbal,Bangalore North,1.5,8153,24178,32491,16119.0,21096.0,34.4,45.1,East,Hebbal
+20,Ganganagar,Bangalore North (Additional),City Circle,Hebbal,Bangalore North,2.3,6592,26256,27361,11416.0,12096.0,34.4,45.1,East,Hebbal
+21,Hebbala,Bangalore North,Kasaba-2,Hebbal,Bangalore North,1.2,8181,24161,32516,20134.0,26455.0,34.6,43.4,East,Hebbal
+22,Vishwanatha Nagenahalli,Bangalore North,Kasaba-2,Hebbal,Bangalore North,1.5,12704,25697,51592,17131.0,34772.0,100.8,117.6,East,Hebbal
+23,Nagavara,Bangalore North,Kasaba-1,Sarvagnanagar,Bangalore Central,2.1,12295,35264,60483,16792.0,29205.0,71.5,89.5,East,Sarvagnanagar
+24,HBR Layout,Bangalore North,Kasaba-1,Sarvagnanagar,Bangalore Central,4.6,13612,32156,58967,6990.0,12717.0,83.4,108.0,East,Sarvagnanagar
+25,Horamavu,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,17.5,23999,28167,95368,1610.0,5437.0,238.6,288.0,Mahadevapura,Krishnarajapuram
+26,Ramamurthynagar,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,7.3,11674,21999,47358,3013.0,6523.0,115.3,143.5,Mahadevapura,Krishnarajapuram
+27,Banaswadi,Bangalore East,Krishnarajapuram,Sarvagnanagar,Bangalore Central,3.4,12922,31998,51268,9411.0,14940.0,60.2,75.6,East,Maruthisevanagar
+28,Kammanahalli,Bangalore South,Begur,Sarvagnanagar,Bangalore Central,1.0,11479,34819,47074,34819.0,45494.0,35.2,46.3,East,Maruthisevanagar
+29,Kacharakanahalli,Bangalore North,Kasaba-1,Sarvagnanagar,Bangalore Central,1.7,8700,29018,33588,17069.0,19916.0,15.7,28.4,East,Maruthisevanagar
+30,Kadugondanahalli,Bangalore North,Kasaba-1,Sarvagnanagar,Bangalore Central,0.7,9758,34842,45748,49774.0,65514.0,31.3,49.7,East,Sarvagnanagar
+31,Kushalnagar,Bangalore North (Additional),City Circle,Pulakeshinagar,Bangalore North,0.6,8192,34046,41936,56743.0,65065.0,23.2,35.2,East,Pulakeshinagar
+32,Kavalbyrasandra,Bangalore North,Kasaba-2,Pulakeshinagar,Bangalore North,1.6,9540,26550,39334,16594.0,24771.0,48.2,56.8,East,Pulakeshinagar
+33,Manorayanapalya,Bangalore South,Tavarekere,Hebbal,Bangalore North,0.8,10572,34777,47926,43471.0,59123.0,37.8,48.48,East,Hebbal
+34,Gangenahalli,Bangalore South,Tavarekere,Hebbal,Bangalore North,1.1,6058,24954,24308,22685.0,22226.0,-2.6,3.9,East,Hebbal
+35,Aramanenagar,Bangalore North,City Circle,Malleshwaram,Bangalore North,7.5,8825,30397,36738,4053.0,4919.0,20.9,33.3,West,Malleshwaram
+36,Mathikere,Bangalore North,City Circle,Malleshwaram,Bangalore North,0.9,9592,35882,37036,39869.0,41069.0,3.2,11.8,West,Malleshwaram
+37,Yeshwanthpura,Bangalore North,City Circle,Rajarajeshwarinagar,Bangalore Rural,0.8,10326,35972,41107,44965.0,53039.0,14.3,28.6,Rajarajeshwarinagar,Yeshwanthpura
+38,H. M. T.,Bangalore North,Yeshwanthpura-1,Rajarajeshwarinagar,Bangalore Rural,5.2,9524,29764,36879,5724.0,7053.0,23.9,31.7,Rajarajeshwarinagar,Yeshwanthpura
+39,Chokkasandra,Bangalore North,Yeshwanthpura-2,Dasarahalli,Bangalore North,3.8,16537,30117,59289,7926.0,15752.0,96.9,106.4,Dasarahalli,Hegganahalli
+40,Dodda Bidarkallu,Bangalore North,Yeshwanthpura-2,Yeshvanthapura,Bangalore North,12.9,19506,19349,72794,1500.0,5649.0,276.2,309.6,Rajarajeshwarinagar,Kengeri
+41,Peenya Industrial Area,Bangalore North,Yeshwanthpura-1,Dasarahalli,Bangalore North,5.5,15805,27467,57814,4994.0,10423.0,110.5,121.2,Dasarahalli,Hegganahalli
+42,Lakshmidevinagar,Bangalore North,Yeshwanthpura-1,Rajarajeshwarinagar,Bangalore Rural,1.5,10620,25578,41352,17052.0,27235.0,61.7,71.0,Rajarajeshwarinagar,Yeshwanthpura
+43,Nandini Layout,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,1.4,13291,34318,51200,24513.0,36191.0,49.2,57.9,West,Mahalakshmi Layout
+44,Marappana Palya,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,2.0,10051,34002,40212,17001.0,19785.0,18.3,28.5,West,Mahalakshmi Layout
+45,Malleshwaram,Bangalore North,City Circle,Malleshwaram,Bangalore North,1.8,8503,36321,34196,20178.0,18939.0,-5.9,-0.2,West,Malleshwaram
+46,Jayachamarajendranagar,Bangalore North (Additional),City Circle,Hebbal,Bangalore North,0.9,7696,30743,31449,34159.0,35246.0,2.3,14.5,East,Hebbal
+47,Devarajeevanahalli,Bangalore North,Kasaba-1,Pulakeshinagar,Bangalore North,1.4,8941,33483,42135,23916.0,30833.0,25.8,35.2,East,Pulakeshinagar
+48,Muneshwaranagar,Bangalore South,City Circle,Pulakeshinagar,Bangalore North,0.5,7419,30508,35814,61016.0,74511.0,17.4,26.9,East,Pulakeshinagar
+49,Lingarajapuram,Bangalore North,Kasaba-1,Sarvagnanagar,Bangalore Central,0.9,8850,32375,37955,35972.0,43274.0,17.2,29.7,East,Sarvagnanagar
+50,Benniganahalli,Bangalore East,Krishnarajapuram,C. V. Raman Nagar,Bangalore Central,4.9,12384,31985,49094,6528.0,9980.0,53.5,67.4,East,C. V. Raman Nagar
+51,Vijinapura,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,2.1,11087,35087,46159,16708.0,22464.0,31.6,42.5,Mahadevapura,Krishnarajapuram
+52,Krishnarajapuram,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,4.8,8961,26485,35168,5518.0,7308.0,32.8,52.8,Mahadevapura,Krishnarajapuram
+53,Basavanapura,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,6.3,11936,22012,48585,3494.0,7740.0,12.7,134.0,Mahadevapura,Krishnarajapuram
+54,Hoodi,Bangalore East,Whitefield,Mahadevapura,Bangalore Central,15.0,12579,20700,50191,1380.0,3349.0,142.5,168.2,Mahadevapura,Mahadevapura
+55,Devasandra,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,3.5,8638,22057,33946,6302.0,9754.0,53.9,69.7,Mahadevapura,Krishnarajapuram
+56,A. Narayanapura,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,2.1,11039,29420,43443,14010.0,20286.0,47.7,62.3,Mahadevapura,Krishnarajapuram
+57,C. V. Raman Nagar,Bangalore East,Krishnarajapuram,C. V. Raman Nagar,Bangalore Central,3.6,16710,29760,58815,8267.0,16379.0,97.6,125.8,East,C. V. Raman Nagar
+58,Hosathippasandra,Bangalore East,Krishnarajapuram,C. V. Raman Nagar,Bangalore Central,3.4,12200,34577,43983,10170.0,13085.0,27.2,44.6,East,C. V. Raman Nagar
+59,Maruthisevanagar,Bangalore East,Krishnarajapuram,Sarvagnanagar,Bangalore Central,2.4,10113,35811,40362,14921.0,16942.0,12.7,26.5,East,Sarvagnanagar
+60,Sagayarapuram,Bangalore North (Additional),City Circle,Pulakeshinagar,Bangalore North,0.8,7340,34874,35334,43593.0,45792.0,1.3,16.8,East,Pulakeshinagar
+61,S. K. Garden,Bangalore North (Additional),City Circle,Pulakeshinagar,Bangalore North,1.3,7941,33939,38050,26107.0,29129.0,12.1,26.5,East,Pulakeshinagar
+62,Ramaswamypalya,Bangalore North (Additional),City Circle,Shivajinagar,Bangalore Central,0.8,7530,32400,34394,40500.0,41334.0,6.2,14.5,East,Shivajinagar
+63,Jayamahal,Bangalore North (Additional),City Circle,Shivajinagar,Bangalore Central,1.4,4808,24065,21728,17189.0,14986.0,-9.7,4.2,East,Shivajinagar
+64,Rajamahal,Bangalore North,City Circle,Malleshwaram,Bangalore North,0.7,7641,33964,31118,48520.0,43530.0,-8.4,-1.0,West,Malleshwaram
+65,Kadumalleshwara,Bangalore North,City Circle,Malleshwaram,Bangalore North,1.4,9823,34053,35609,24324.0,26086.0,4.6,15.7,West,Malleshwaram
+66,Subrahmanyanagar,Bangalore North,City Circle,Malleshwaram,Bangalore North,0.9,9383,34833,35709,38703.0,37919.0,2.4,10.0,West,Malleshwaram
+67,Nagapura,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,1.8,8667,35553,34575,19752.0,19260.0,-2.8,6.9,West,Mahalakshmi Layout
+68,Mahalakshmipuram,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,0.9,11563,35976,44615,39973.0,47275.0,24.0,33.0,West,Mahalakshmi Layout
+69,Laggere,Bangalore North,Yeshwanthpura-1,Rajarajeshwarinagar,Bangalore Rural,1.6,15178,25370,57077,15856.0,36245.0,125.0,137.4,Rajarajeshwarinagar,Rajarajeshwarinagar
+70,Rajagopalanagar,Bangalore North,Yeshwanthpura-1,Dasarahalli,Bangalore North,2.2,17262,28604,61479,13002.0,28249.0,114.9,134.5,Dasarahalli,Hegganahalli
+71,Hegganahalli,Bangalore North,Yeshwanthpura-2,Dasarahalli,Bangalore North,1.8,18438,30889,66314,17161.0,37639.0,114.7,133.0,Dasarahalli,Hegganahalli
+72,Herohalli,Bangalore North,Yeshwanthpura-2,Yeshvanthapura,Bangalore North,7.8,16215,19668,62272,2522.0,8035.0,216.6,240.0,Rajarajeshwarinagar,Kengeri
+73,Kottigepalya,Bangalore North,Yeshwanthpura-2,Rajarajeshwarinagar,Bangalore Rural,5.8,17739,29100,68922,5017.0,11784.0,136.8,148.7,Rajarajeshwarinagar,Rajarajeshwarinagar
+74,Shakthiganapathinagar,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,0.7,11074,34530,43844,49329.0,62588.0,27.0,37.4,West,Mahalakshmi Layout
+75,Shankara Matha,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,1.1,12433,35679,48734,32435.0,44963.0,36.6,48.6,West,Mahalakshmi Layout
+76,Gayathrinagar,Bangalore North,City Circle,Malleshwaram,Bangalore North,0.6,8489,35389,33236,58982.0,51465.0,-6.1,0.9,West,Malleshwaram
+77,Dattathreya Temple,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,0.7,8325,34236,33388,48909.0,46485.0,-2.5,4.4,West,Gandhinagar
+78,Pulakeshinagar,Bangalore North (Additional),City Circle,Pulakeshinagar,Bangalore North,1.7,6595,28149,28835,16558.0,16761.0,2.4,13.0,East,Pulakeshinagar
+79,Sarvagnanagar,Bangalore East,Krishnarajapuram,C. V. Raman Nagar,Bangalore Central,3.6,9052,34943,37291,9706.0,10218.0,6.7,17.1,East,C. V. Raman Nagar
+80,Hoysalanagar,Bangalore East,Krishnarajapuram,C. V. Raman Nagar,Bangalore Central,2.1,8877,35890,35228,17090.0,17131.0,-1.8,11.6,East,C. V. Raman Nagar
+81,Vignananagar,Bangalore East,Krishnarajapuram,Krishnarajapuram,Bangalore North,5.7,15419,24757,57062,4343.0,9935.0,130.5,165.3,Mahadevapura,Krishnarajapuram
+82,Garudacharpalya,Bangalore East,Whitefield,Mahadevapura,Bangalore Central,6.8,13453,20920,49631,3076.0,7316.0,137.2,154.9,Mahadevapura,Krishnarajapuram
+83,Kadugudi,Bangalore East,Bidarahalli,Mahadevapura,Bangalore Central,11.2,11423,22205,43942,1983.0,3934.0,97.9,122.8,Mahadevapura,Krishnarajapuram
+84,Hagadooru,Bangalore East,Whitefield,Mahadevapura,Bangalore Central,12.6,13419,25915,50556,2057.0,4003.0,95.1,124.1,Mahadevapura,Krishnarajapuram
+85,Doddanekkundi,Bangalore East,Varthur,Mahadevapura,Bangalore Central,12.0,17755,22016,63083,1835.0,5270.0,186.5,235.8,Mahadevapura,Krishnarajapuram
+86,Marathahalli,Bangalore East,Varthur,Mahadevapura,Bangalore Central,3.1,11051,22489,39768,7255.0,12679.0,76.8,107.3,Mahadevapura,Mahadevapura
+87,HAL Airport,Bangalore East,Varthur,Krishnarajapuram,Bangalore North,6.8,10044,33066,39926,4863.0,5888.0,20.7,35.2,Mahadevapura,Krishnarajapuram
+88,Jeevanabima Nagar,Bangalore East,Varthur,C. V. Raman Nagar,Bangalore Central,1.9,9741,36152,38251,19027.0,20286.0,5.8,17.5,East,C. V. Raman Nagar
+89,Jogupalya,Bangalore North,City Circle,Shanthinagar,Bangalore Central,0.9,8806,34611,33793,38457.0,37452.0,-2.4,8.4,East,Shanthinagar
+90,Ulsoor,Bangalore North,City Circle,Shivajinagar,Bangalore Central,1.7,7771,35891,35090,21112.0,20803.0,-2.2,10.1,East,Shivajinagar
+91,Bharathinagar,Bangalore North,City Circle,Shivajinagar,Bangalore Central,0.8,7074,32632,32689,40790.0,41815.0,0.2,13.4,East,Shivajinagar
+92,Shivajinagar,Bangalore North (Additional),City Circle,Shivajinagar,Bangalore Central,0.4,7276,35740,37506,89350.0,87856.0,4.9,22.0,East,Shivajinagar
+93,Vasanthnagar,Bangalore North,City Circle,Shivajinagar,Bangalore Central,3.1,5304,25632,22815,8268.0,7286.0,-11.0,-3.4,East,Shivajinagar
+94,Gandhinagar,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,1.9,6599,35310,31208,18584.0,16334.0,-11.6,-3.9,West,Gandhinagar
+95,Subhashnagar,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,1.3,8711,35427,37693,27252.0,28599.0,6.4,21.5,West,Gandhinagar
+96,Okalipuram,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,0.8,8693,35875,38110,44844.0,46279.0,6.2,16.7,West,Gandhinagar
+97,Dayanandanagar,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.4,8253,34595,35721,86488.0,80035.0,3.3,14.5,West,Rajajinagar
+98,Prakashnagar,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.6,8276,35465,32913,59108.0,57730.0,-7.2,1.2,West,Rajajinagar
+99,Rajajinagar,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.9,8398,33231,33084,36923.0,38388.0,-0.4,11.1,West,Rajajinagar
+100,Basaveshwaranagar,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.8,7495,27002,30333,33753.0,36191.0,12.3,21.9,West,Rajajinagar
+101,Kamakshipalya,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.9,7482,25742,30051,28602.0,33135.0,16.7,27.9,West,Rajajinagar
+102,Vrishabhavathi,Bangalore North,City Circle,Mahalakshmi Layout,Bangalore North,1.0,13443,34339,50893,34339.0,51187.0,48.2,63.7,West,Mahalakshmi Layout
+103,Kaveripura,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,1.7,14168,35256,53532,20739.0,32357.0,51.8,62.9,South,Govindarajanagar
+104,Govindarajanagar,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,0.8,6678,25773,26873,32216.0,34956.0,4.3,13.8,South,Govindarajanagar
+105,Agrahara Dasarahalli,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,0.8,7192,26587,28355,33234.0,35597.0,5.6,15.3,South,Govindarajanagar
+106,Dr. Rajkumar,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,1.0,6077,24752,24181,24752.0,24492.0,-2.3,6.5,South,Govindarajanagar
+107,Shivanagar,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,0.8,9260,35797,36461,44746.0,46943.0,1.3,8.6,West,Rajajinagar
+108,Srirama Mandir,Bangalore North,City Circle,Rajaji Nagar,Bangalore Central,1.1,8156,33613,33866,30557.0,31973.0,0.8,9.7,West,Rajajinagar
+109,Chickpete,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,0.7,6842,33698,33292,48140.0,46929.0,-1.2,10.6,West,Gandhinagar
+110,Sampangiramanagar,Bangalore North,City Circle,Shivajinagar,Bangalore Central,4.4,6423,33120,27504,7527.0,6185.0,-17.0,-7.4,East,Shivajinagar
+111,Shanthalanagar,Bangalore North,City Circle,Shanthinagar,Bangalore Central,4.0,5493,30225,22995,7556.0,5745.0,-23.9,-13.9,East,Shanthinagar
+112,Domlur,Bangalore North,City Circle,Shanthinagar,Bangalore Central,1.7,7844,34703,30638,20414.0,17557.0,-11.7,-4.3,East,Shanthinagar
+113,Konena Agrahara,Bangalore South,Begur,C. V. Raman Nagar,Bangalore Central,2.1,10725,29344,38108,13973.0,17919.0,29.9,48.0,East,C. V. Raman Nagar
+114,Agaram,Bangalore North (Additional),City Circle,Shanthinagar,Bangalore Central,11.0,7734,35632,36916,3239.0,3345.0,3.6,12.1,East,Shanthinagar
+115,Vannarpet,Bangalore North,City Circle,Shanthinagar,Bangalore Central,0.8,8466,35532,37060,44415.0,48898.0,4.3,12.5,East,Shanthinagar
+116,Neelasandra,Bangalore North,City Circle,Shanthinagar,Bangalore Central,0.5,10743,36279,48534,72558.0,94287.0,33.8,46.0,East,Shanthinagar
+117,Shanthinagar,Bangalore North,City Circle,Shanthinagar,Bangalore Central,2.7,9465,36426,42095,13491.0,15494.0,15.6,24.3,East,Shanthinagar
+118,Sudhamanagar,Bangalore North,City Circle,Chickpet,Bangalore South,1.0,5953,32202,28784,32202.0,28586.0,-10.6,0.3,South,Chickpet
+119,Dharmarayaswamy Temple,Bangalore North,City Circle,Chickpet,Bangalore South,1.1,5485,33199,27076,30181.0,24561.0,-18.4,-11.1,South,Chickpet
+120,Cottonpet,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,0.8,8652,36582,37344,45728.0,49463.0,2.1,14.0,West,Gandhinagar
+121,Binnipete,Bangalore North,City Circle,Gandhi Nagar,Bangalore Central,0.8,9061,33946,37354,42433.0,48081.0,10.0,24.2,West,Gandhinagar
+122,Kempapura Agrahara,Bangalore North,City Circle,Vijay Nagar,Bangalore South,0.4,10051,33736,40032,84340.0,113291.0,18.7,32.3,South,Vijayanagar
+123,Vijaynagar,Bangalore North,City Circle,Vijay Nagar,Bangalore South,0.7,9943,36077,40331,51539.0,55298.0,11.8,22.7,South,Vijayanagar
+124,Hosahalli,Bangalore North,City Circle,Vijay Nagar,Bangalore South,0.9,9068,32103,37347,35670.0,55298.0,11.8,22.7,South,Vijayanagar
+125,Marenahalli,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,0.7,5423,20068,21171,28669.0,30709.0,5.5,15.5,South,Govindarajanagar
+126,Maruthi Mandira,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,0.8,7716,21784,29319,27230.0,37155.0,34.6,46.7,South,Govindarajanagar
+127,Moodalapalya,Bangalore North,City Circle,Govindraj Nagar,Bangalore South,1.0,11125,24487,43729,24487.0,45077.0,78.6,64.6,South,Govindarajanagar
+128,Nagarabhavi,Bangalore North,Yeshwanthpura-2,Govindraj Nagar,Bangalore South,1.6,8255,20269,35780,12668.0,22406.0,76.5,84.8,South,Govindarajanagar
+129,Jnanabharathi,Bangalore South,Kengeri,Rajarajeshwarinagar,Bangalore Rural,11.9,17410,25889,68132,2176.0,5743.0,163.2,187.9,Rajarajeshwarinagar,Rajarajeshwarinagar
+130,Ullalu,Bangalore South,Kengeri,Yeshvanthapura,Bangalore North,8.7,14511,20332,58199,2337.0,6688.0,186.2,208.7,Rajarajeshwarinagar,Kengeri
+131,Nayandahalli,Bangalore South,Kengeri,Govindraj Nagar,Bangalore South,2.1,10285,22878,42785,10894.0,20860.0,87.0,98.1,South,Govindarajanagar
+132,Attiguppe,Bangalore North,City Circle,Vijay Nagar,Bangalore South,1.4,10576,26806,41487,19147.0,29971.0,54.8,72.0,South,Vijayanagar
+133,Hampinagar,Bangalore North,City Circle,Vijay Nagar,Bangalore South,1.1,8456,30355,35113,27595.0,31659.0,15.7,25.5,South,Vijayanagar
+134,Bapujinagar,Bangalore North,City Circle,Vijay Nagar,Bangalore South,0.7,10647,36234,49484,51763.0,72549.0,36.6,45.4,South,Vijayanagar
+135,Padarayanapura,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.3,7273,35213,37599,117377.0,118059.0,6.8,17.0,West,Chamarajpet
+136,Jagjivanram Nagar,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.6,7751,33758,38639,56263.0,60762.0,14.5,22.2,West,Chamarajpet
+137,Rayapuram,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.4,7549,32949,36039,82373.0,81770.0,9.4,26.9,West,Chamarajpet
+138,Chalavadipalya,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.4,4896,25319,24801,63298.0,62762.0,-2.0,5.1,West,Chamarajpet
+139,Krishnarajendra Market,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.8,5903,28514,29344,35643.0,36068.0,2.9,7.6,West,Chamarajpet
+140,Chamarajapet,Bangalore North,City Circle,Chamrajpet,Bangalore Central,1.0,7500,33398,32213,33398.0,30976.0,-3.5,5.3,West,Chamarajpet
+141,Azadnagar,Bangalore North,City Circle,Chamrajpet,Bangalore Central,0.7,9246,35741,38825,51059.0,57539.0,8.6,20.3,West,Chamarajpet
+142,Sunkenahalli,Bangalore North,City Circle,Chickpet,Bangalore South,1.5,8643,36158,34666,24105.0,23137.0,4.1,3.4,South,Chickpet
+143,Visvesvarapuram,Bangalore North,City Circle,Chickpet,Bangalore South,2.5,7361,36093,32462,14437.0,13186.0,-10.1,-2.5,South,Chickpet
+144,Siddapura,Bangalore North,City Circle,Chickpet,Bangalore South,0.7,7396,32194,34879,45991.0,52299.0,8.3,14.6,South,Chickpet
+145,Hombegowdanagar,Bangalore North,City Circle,Chickpet,Bangalore South,1.4,8948,36455,38309,26039.0,27202.0,5.1,16.4,South,Chickpet
+146,Lakkasandra,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.3,7229,28303,30667,21772.0,23689.0,8.4,21.8,South,BTM Layout
+147,Adugodi,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.6,8236,29945,34299,18716.0,21559.0,14.5,26.0,South,BTM Layout
+148,Ejipura,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.9,12575,29105,47004,15318.0,25093.0,61.5,84.0,South,BTM Layout
+149,Varthur,Bangalore East,Varthur,Mahadevapura,Bangalore Central,28.3,14256,25067,54625,886.0,1929.0,117.9,160.2,Mahadevapura,Mahadevapura
+150,Bellandur,Bangalore East,Varthur,Mahadevapura,Bangalore Central,26.4,22368,20526,80180,778.0,3041.0,290.6,374.5,Mahadevapura,Mahadevapura
+151,Koramangala,Bangalore South,Begur,B.T.M Layout,Bangalore South,3.7,9719,35359,38316,9556.0,10323.0,8.4,17.1,South,BTM Layout
+152,Suddaguntepalya,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.7,10933,35910,39997,21124.0,23063.0,11.4,31.0,South,BTM Layout
+153,Jayanagar,Bangalore North,City Circle,Chickpet,Bangalore South,2.5,8427,35963,38151,14385.0,15288.0,6.1,17.8,South,Chickpet
+154,Basavanagudi,Bangalore South,City Circle,Basavanagudi,Bangalore South,1.2,8624,36015,32640,30013.0,28071.0,-9.4,-2.7,South,Basavanagudi
+155,Hanumanthanagar,Bangalore South,City Circle,Basavanagudi,Bangalore South,1.0,9483,35065,36982,35065.0,37440.0,5.5,13.1,South,Basavanagudi
+156,Srinagar,Bangalore South,City Circle,Basavanagudi,Bangalore South,0.8,10574,36045,41379,45056.0,51685.0,14.8,22.7,South,Basavanagudi
+157,Gali Anjaneya Temple,Bangalore North,City Circle,Vijay Nagar,Bangalore South,1.1,8668,27264,34653,24785.0,30439.0,27.1,36.7,South,Vijayanagar
+158,Deepanjalinagar,Bangalore North,City Circle,Vijay Nagar,Bangalore South,2.1,11676,30924,45928,14726.0,21980.0,48.5,59.5,South,Vijayanagar
+159,Kengeri,Bangalore South,Kengeri,Yeshvanthapura,Bangalore North,5.1,10168,24870,40771,4876.0,7980.0,63.9,74.4,Rajarajeshwarinagar,Kengeri
+160,Rajarajeshwarinagar,Bangalore South,Kengeri,Rajarajeshwarinagar,Bangalore Rural,11.1,14408,23282,56897,2097.0,5112.0,144.4,160.9,Rajarajeshwarinagar,Rajarajeshwarinagar
+161,Hosakerehalli,Bangalore South,Uttarahalli,Padmanabhanagar,Bangalore South,1.3,12122,21185,46805,16296.0,34776.0,120.9,137.6,South,Padmanabhanagar
+162,Girinagar,Bangalore South,Uttarahalli,Basavanagudi,Bangalore South,1.8,11180,34912,43195,19396.0,24537.0,23.7,33.4,South,Basavanagudi
+163,Kathriguppe,Bangalore South,Uttarahalli,Basavanagudi,Bangalore South,1.1,11997,35736,45572,32487.0,41071.0,27.5,35.5,South,Basavanagudi
+164,Vidyapeetha,Bangalore South,Uttarahalli,Basavanagudi,Bangalore South,1.2,11425,34535,43483,28779.0,35279.0,25.9,39.2,South,Basavanagudi
+165,Ganesh Mandira,Bangalore South,City Circle,Padmanabhanagar,Bangalore South,1.6,6472,23101,25998,14438.0,15979.0,12.5,21.0,South,Padmanabhanagar
+166,Karisandra,Bangalore South,Uttarahalli,Padmanabhanagar,Bangalore South,1.1,6492,30206,27040,27460.0,24444.0,-10.5,3.3,South,Padmanabhanagar
+167,Yediyur,Bangalore South,City Circle,Padmanabhanagar,Bangalore South,1.2,8455,34591,32756,28826.0,26683.0,-5.3,3.7,South,Padmanabhanagar
+168,Pattabhiramnagar,Bangalore South,City Circle,Jayanagar,Bangalore South,1.7,7163,30989,28353,18229.0,16438.0,-8.5,1.6,South,Jayanagar
+169,Byrasandra,Bangalore South,Uttarahalli,Jayanagar,Bangalore South,0.9,7423,30638,32066,34042.0,36971.0,4.7,15.1,South,Jayanagar
+170,Jayanagar East,Bangalore South,City Circle,Jayanagar,Bangalore South,1.0,7961,30846,33927,30846.0,32869.0,10.0,22.5,South,Jayanagar
+171,Gurappanapalya,Bangalore South,Begur,Jayanagar,Bangalore South,0.7,11517,35828,42624,51183.0,72068.0,36.7,53.9,South,Jayanagar
+172,Madiwala,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.2,11517,35155,42694,29296.0,36612.0,21.2,41.3,South,BTM Layout
+173,Jakkasandra,Bangalore South,Begur,B.T.M Layout,Bangalore South,1.5,9040,24088,33521,16059.0,22020.0,39.2,59.7,South,BTM Layout
+174,HSR Layout,Bangalore South,Begur,Bommanahalli,Bangalore South,7.1,16847,24749,63033,3486.0,8879.0,154.7,182.9,Bommanahalli,Bommanahalli
+175,Bommanahalli,Bangalore South,Begur,Bommanahalli,Bangalore South,1.8,11368,24307,43585,13504.0,23819.0,79.3,92.8,Bommanahalli,Bommanahalli
+176,BTM Layout,Bangalore South,Begur,B.T.M Layout,Bangalore South,2.1,14540,34436,52250,16398.0,24688.0,51.7,77.1,South,BTM Layout
+177,J. P. Nagar,Bangalore South,Uttarahalli,Jayanagar,Bangalore South,1.8,7566,28508,28846,15838.0,15915.0,1.2,14.0,South,Jayanagar
+178,Sarakki,Bangalore South,Uttarahalli,Jayanagar,Bangalore South,1.3,7985,26707,31034,20544.0,23305.0,16.2,28.3,South,Jayanagar
+179,Shakambarinagar,Bangalore South,Uttarahalli,Jayanagar,Bangalore South,1.9,6537,23239,25871,12231.0,13946.0,11.3,19.8,South,Jayanagar
+180,Banashankari Temple,Bangalore South,City Circle,Padmanabhanagar,Bangalore South,0.7,9461,34022,42171,48603.0,61696.0,24.0,32.1,South,Padmanabhanagar
+181,Kumaraswamy Layout,Bangalore South,Uttarahalli,Padmanabhanagar,Bangalore South,1.8,11881,35384,47182,19658.0,25514.0,33.3,44.0,South,Padmanabhanagar
+182,Padmanabhanagar,Bangalore South,Uttarahalli,Padmanabhanagar,Bangalore South,1.7,10771,25454,41037,14973.0,24311.0,61.2,75.6,South,Padmanabhanagar
+183,Chikkalasandra,Bangalore South,Uttarahalli,Padmanabhanagar,Bangalore South,1.1,11403,24677,43364,22434.0,39948.0,75.7,87.8,South,Padmanabhanagar
+184,Uttarahalli,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,9.9,14675,21845,57209,2207.0,5759.0,161.9,176.3,Bommanahalli,South
+185,Yelachenahalli,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,1.6,11338,28000,46943,17500.0,29234.0,67.7,85.7,Bommanahalli,South
+186,Jaraganahalli,Bangalore South,Uttarahalli,Bommanahalli,Bangalore South,1.3,9818,23299,38294,17922.0,29756.0,64.4,77.2,Bommanahalli,Bommanahalli
+187,Puttenahalli,Bangalore South,Uttarahalli,Bommanahalli,Bangalore South,2.9,13230,20544,49207,7084.0,17137.0,139.5,171.9,Bommanahalli,Bommanahalli
+188,Bilekahalli,Bangalore South,Begur,Bommanahalli,Bangalore South,4.3,13186,22510,49884,5235.0,11721.0,121.6,143.9,Bommanahalli,Bommanahalli
+189,Hongasandra,Bangalore South,Begur,Bommanahalli,Bangalore South,2.1,18192,23058,68554,10980.0,32066.0,197.3,219.6,Bommanahalli,Bommanahalli
+190,Mangammanapalya,Bangalore South,Begur,Bommanahalli,Bangalore South,3.5,16903,27391,65890,7826.0,18956.0,140.6,162.1,Bommanahalli,Bommanahalli
+191,Singasandra,Bangalore South,Begur,Bangalore South,Bangalore Rural,9.7,18214,21410,71004,2207.0,7283.0,231.6,241.5,Bommanahalli,South
+192,Begur,Bangalore South,Begur,Bangalore South,Bangalore Rural,19.0,21322,19287,80037,1015.0,4216.0,315.0,389.3,Bommanahalli,South
+193,Arakere,Bangalore South,Begur,Bommanahalli,Bangalore South,6.6,15272,25003,58355,3788.0,8810.0,133.4,157.1,Bommanahalli,Bommanahalli
+194,Gottigere,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,7.4,13457,21526,51911,2909.0,7049.0,141.2,165.2,Bommanahalli,South
+195,Konanakunte,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,3.4,14984,20181,57335,5936.0,16761.0,184.1,212.9,Bommanahalli,South
+196,Anjanapura,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,11.4,11049,21080,45608,1849.0,3997.0,116.4,135.1,Bommanahalli,South
+197,Vasanthapura,Bangalore South,Uttarahalli,Bangalore South,Bangalore Rural,5.7,16079,24522,62057,4302.0,10852.0,153.1,167.7,Bommanahalli,South
+198,Hemmigepura,Bangalore South,Kengeri,Yeshvanthapura,Bangalore North,30.5,12687,24311,50440,797.0,1652.0,107.5,138.8,Rajarajeshwarinagar,Kengeri

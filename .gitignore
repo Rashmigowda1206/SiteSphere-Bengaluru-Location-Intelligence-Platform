@@ -1,0 +1,17 @@
+node_modules/
+frontend/dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+/sitesphere.db
+/sitesphere.db-wal
+/sitesphere.db-shm
+backend/sitesphere.db-wal
+backend/sitesphere.db-shm
+datasets/uploads/
+datasets/reports/
+datasets/models/
+*.log
+.DS_Store
+.vercel/

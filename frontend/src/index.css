@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #F7F9FC;
+    color: #17243A;
+  }
+
+  h1, h2, h3, .font-metric {
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* UrbanScope clean scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Leaflet map overrides matching UrbanScope theme */
+.leaflet-container {
+  font-family: 'Inter', system-ui, sans-serif !important;
+  background: #EEF2F7;
+  z-index: 1;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  box-shadow: 0 10px 28px rgba(23, 36, 58, 0.14) !important;
+  border: 1px solid #E5EAF1;
+  padding: 2px;
+}
+.leaflet-popup-content {
+  margin: 10px 12px !important;
+}
+.leaflet-control-zoom {
+  border: 1px solid #E5EAF1 !important;
+  box-shadow: 0 2px 10px rgba(23, 36, 58, 0.08) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+.leaflet-control-zoom a {
+  color: #17243A !important;
+  background: #FFFFFF !important;
+}
+.leaflet-control-zoom a:hover {
+  background: #EAF1FF !important;
+  color: #3267DB !important;
+}
+.sitesphere-card {
+  @apply bg-white rounded-[14px] border border-[#E5EAF1] shadow-card transition-shadow duration-200;
+}
+.sitesphere-card:hover {
+  @apply shadow-cardHover;
+}
